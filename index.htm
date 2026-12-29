@@ -1,1 +1,40 @@
 
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的第一個網頁遊戲</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #172033;
+  color: white;
+  padding: 50px 15px;
+}
+button {
+  font-size: 24px;
+  padding: 20px 40px;
+  border: 0;
+  border-radius: 12px;
+  background: #38bdf8;
+  cursor: pointer;
+}
+h1 { color: #38bdf8; }
+</style>
+</head>
+<body>
+<h1>點擊挑戰遊戲</h1>
+<p>挑戰看看你能點擊幾次！</p>
+<h2>分數：<span id="score">0</span></h2>
+<button onclick="addScore()">點我得分！</button>
+<script>
+let score = 0;
+function addScore() {
+  score++;
+  document.getElementById("score").textContent = score;
+}
+</script>
+</body>
+</html>
